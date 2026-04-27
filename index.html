@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eGov — Digital Government Solutions</title>
+
+  <!-- ── External dependencies ─────────────────────────────── -->
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Google Fonts: DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ── Our own stylesheet ────────────────────────────────── -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="site-nav navbar navbar-expand-lg" aria-label="Main navigation">
+    <div class="container">
+
+      <!-- Brand -->
+      <a class="navbar-brand" href="#">e<span>Gov</span></a>
+
+      <!-- Mobile hamburger -->
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav links -->
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stats">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link btn-nav-cta" href="#cta">Get Started</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- Left: headline + copy + CTAs -->
+        <div class="col-lg-6">
+
+          <div class="hero-badge">
+            <i class="bi bi-stars"></i> New — eGov 2025 Platform
+          </div>
+
+          <h1 id="hero-heading">
+            Smarter Government,<br />
+            <span class="highlight">Better Lives.</span>
+          </h1>
+
+          <p class="lead">
+            eGov delivers digital-first solutions for public services —
+            faster permits, transparent records, and seamless citizen
+            interactions, all in one platform.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn-primary-custom">
+              Start Free Trial &nbsp;<i class="bi bi-arrow-right"></i>
+            </button>
+            <button class="btn-outline-custom">
+              <i class="bi bi-play-circle-fill" style="color: var(--color-primary);"></i>
+              Watch Demo
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Right: hero image + floating stat badges -->
+        <div class="col-lg-6">
+          <div class="hero-img-wrap">
+
+            <!--
+              Image source strategy:
+              Primary  → via.placeholder.com (reliable CDN, no CORS issues)
+              Fallback → inline SVG injected by script.js on error
+            -->
+            <img
+              src="https://via.placeholder.com/680x420/dbeafe/1a6eff?text=eGov+Dashboard"
+              alt="eGov platform dashboard preview"
+              width="680"
+              height="420"
+              loading="eager"
+              data-fallback-color="#dbeafe"
+              data-fallback-text="eGov Dashboard"
+            />
+
+            <!-- Floating badge — Cities Served -->
+            <div class="stat-badge stat-badge-1">
+              <div class="stat-icon" style="background:#ffe4e4;">🏛️</div>
+              <div>
+                <div class="stat-num">1,200+</div>
+                <div class="stat-label">Cities Served</div>
+              </div>
+            </div>
+
+            <!-- Floating badge — Uptime SLA -->
+            <div class="stat-badge stat-badge-2">
+              <div class="stat-icon" style="background:#dcfce7;">✅</div>
+              <div>
+                <div class="stat-num">98.7%</div>
+                <div class="stat-label">Uptime SLA</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TRUST BAR — partner / client logos
+  ============================================================ -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-auto">
+          <p class="mb-0">Trusted by</p>
+        </div>
+        <div class="col">
+          <div class="d-flex flex-wrap gap-4 align-items-center">
+            <span class="trust-logo">CityOS</span>
+            <span class="trust-logo">MuniTech</span>
+            <span class="trust-logo">PublicNet</span>
+            <span class="trust-logo">GovCloud</span>
+            <span class="trust-logo">CivicPro</span>
+            <span class="trust-logo">StateLink</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       FEATURES SECTION
+  ============================================================ -->
+  <section class="features-section" id="features" aria-labelledby="features-heading">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="row mb-5">
+        <div class="col-lg-6">
+          <p class="section-label">Why eGov</p>
+          <h2 class="section-title" id="features-heading">
+            Built for the way government works
+          </h2>
+        </div>
+        <div class="col-lg-6 d-flex align-items-end">
+          <p class="section-subtitle">
+            From permit tracking to public dashboards, every feature is
+            designed around real civic workflows and compliance requirements.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature cards — 3-column grid on desktop -->
+      <div class="row g-4">
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#eff6ff; color:#1a6eff;">
+              <i class="bi bi-shield-check-fill"></i>
+            </div>
+            <h3>Enterprise Security</h3>
+            <p>SOC 2 Type II certified with end-to-end encryption, role-based
+               access control, and full audit trails.</p>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#f0fdf4; color:#16a34a;">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <h3>Real-Time Processing</h3>
+            <p>Permit approvals and public records requests handled in minutes,
+               not weeks, with automated workflows.</p>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#fff7ed; color:#ea580c;">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <h3>Citizen Self-Service</h3>
+            <p>Residents manage requests, payments, and documents 24/7 through
+               a clean, accessible web portal.</p>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#faf5ff; color:#9333ea;">
+              <i class="bi bi-bar-chart-fill"></i>
+            </div>
+            <h3>Live Analytics</h3>
+            <p>Interactive dashboards give administrators real-time visibility
+               into service demand and performance.</p>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#fff1f2; color:#e11d48;">
+              <i class="bi bi-phone-fill"></i>
+            </div>
+            <h3>Mobile-First Design</h3>
+            <p>Fully responsive interfaces work seamlessly on any device —
+               phone, tablet, or desktop kiosk.</p>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <article class="feature-card">
+            <div class="feature-icon" style="background:#eff6ff; color:#0284c7;">
+              <i class="bi bi-plug-fill"></i>
+            </div>
+            <h3>Open Integrations</h3>
+            <p>Connect with GIS, financial, and legacy systems through our
+               RESTful API and 60+ pre-built connectors.</p>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PRODUCTS SECTION — "Latest at eGov"
+  ============================================================ -->
+  <section class="products-section" id="products" aria-labelledby="products-heading">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="row align-items-end mb-5">
+        <div class="col-lg-6">
+          <p class="section-label">Latest at eGov</p>
+          <h2 class="section-title" id="products-heading">
+            Solutions for every department
+          </h2>
+        </div>
+        <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+          <a href="#" class="btn-outline-custom d-inline-flex">
+            View all products <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Product cards — 4-column grid on desktop -->
+      <div class="row g-4">
+
+        <!-- Card 1: PermitFlow Pro -->
+        <div class="col-sm-6 col-lg-3">
+          <article class="product-card">
+            <div class="card-img-wrap">
+              <img
+                src="https://via.placeholder.com/400x200/dbeafe/1a6eff?text=PermitFlow"
+                alt="PermitFlow Pro product"
+                width="400"
+                height="200"
+                loading="lazy"
+                data-fallback-color="#dbeafe"
+                data-fallback-text="PermitFlow Pro"
+              />
+            </div>
+            <div class="card-body-inner">
+              <span class="product-tag">Permits</span>
+              <h4>PermitFlow Pro</h4>
+              <p>End-to-end permit lifecycle management for building, zoning,
+                 and environmental departments.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">
+                  $49<span style="font-size:0.8rem;font-weight:500;color:var(--color-muted);">/mo</span>
+                  <span class="old-price">$79</span>
+                </span>
+                <button class="btn-card">Learn More</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2: CivicPay Gateway -->
+        <div class="col-sm-6 col-lg-3">
+          <article class="product-card">
+            <div class="card-img-wrap">
+              <img
+                src="https://via.placeholder.com/400x200/dcfce7/16a34a?text=CivicPay"
+                alt="CivicPay Gateway product"
+                width="400"
+                height="200"
+                loading="lazy"
+                data-fallback-color="#dcfce7"
+                data-fallback-text="CivicPay Gateway"
+              />
+            </div>
+            <div class="card-body-inner">
+              <span class="product-tag">Finance</span>
+              <h4>CivicPay Gateway</h4>
+              <p>Secure online payment processing for taxes, fines, utility
+                 bills, and municipal fees.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">
+                  $39<span style="font-size:0.8rem;font-weight:500;color:var(--color-muted);">/mo</span>
+                  <span class="old-price">$59</span>
+                </span>
+                <button class="btn-card">Learn More</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3: RecordVault -->
+        <div class="col-sm-6 col-lg-3">
+          <article class="product-card">
+            <div class="card-img-wrap">
+              <img
+                src="https://via.placeholder.com/400x200/fef9c3/ca8a04?text=RecordVault"
+                alt="RecordVault product"
+                width="400"
+                height="200"
+                loading="lazy"
+                data-fallback-color="#fef9c3"
+                data-fallback-text="RecordVault"
+              />
+            </div>
+            <div class="card-body-inner">
+              <span class="product-tag">Records</span>
+              <h4>RecordVault</h4>
+              <p>FOIA-compliant digital records management with powerful
+                 search and automated retention.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">
+                  $59<span style="font-size:0.8rem;font-weight:500;color:var(--color-muted);">/mo</span>
+                  <span class="old-price">$89</span>
+                </span>
+                <button class="btn-card">Learn More</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4: CityPulse Dashboard -->
+        <div class="col-sm-6 col-lg-3">
+          <article class="product-card">
+            <div class="card-img-wrap">
+              <img
+                src="https://via.placeholder.com/400x200/ffe4e6/e11d48?text=CityPulse"
+                alt="CityPulse Dashboard product"
+                width="400"
+                height="200"
+                loading="lazy"
+                data-fallback-color="#ffe4e6"
+                data-fallback-text="CityPulse Dashboard"
+              />
+            </div>
+            <div class="card-body-inner">
+              <span class="product-tag">Analytics</span>
+              <h4>CityPulse Dashboard</h4>
+              <p>Live city-wide KPI monitoring with customisable widgets,
+                 alerts, and public transparency portals.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">
+                  $69<span style="font-size:0.8rem;font-weight:500;color:var(--color-muted);">/mo</span>
+                  <span class="old-price">$99</span>
+                </span>
+                <button class="btn-card">Learn More</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       STATS ROW
+  ============================================================ -->
+  <section class="stats-section" id="stats" aria-label="eGov key statistics">
+    <div class="container">
+      <div class="row gy-4 align-items-center text-center">
+
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="num">1,200+</div>
+            <div class="desc">Cities &amp; Municipalities</div>
+          </div>
+        </div>
+
+        <div class="col-md-auto d-none d-md-block">
+          <div class="stat-divider"></div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="num">40M+</div>
+            <div class="desc">Citizens Served</div>
+          </div>
+        </div>
+
+        <div class="col-md-auto d-none d-md-block">
+          <div class="stat-divider"></div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="stat-item">
+            <div class="num">98.7%</div>
+            <div class="desc">Uptime Guarantee</div>
+          </div>
+        </div>
+
+        <div class="col-md-auto d-none d-md-block">
+          <div class="stat-divider"></div>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <div class="stat-item">
+            <div class="num">4.9★</div>
+            <div class="desc">Average Rating</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="cta-section" id="cta" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-card">
+        <div class="row align-items-center gy-4">
+
+          <div class="col-lg-7">
+            <h2 id="cta-heading">
+              Ready to modernise your city's services?
+            </h2>
+            <p>
+              Join over 1,200 governments already using eGov to reduce
+              paperwork, cut costs, and deliver better outcomes for citizens.
+            </p>
+          </div>
+
+          <div class="col-lg-5 d-flex flex-wrap gap-3 justify-content-lg-end">
+            <button class="btn-cta-white">Get Started Free</button>
+            <button class="btn-cta-ghost">Talk to Sales</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="about" aria-label="Site footer">
+    <div class="container">
+      <div class="row gy-5">
+
+        <!-- Brand + tagline + socials -->
+        <div class="col-lg-4">
+          <div class="footer-brand">e<span>Gov</span></div>
+          <p class="footer-tagline">
+            Empowering governments with modern digital infrastructure
+            to deliver fast, transparent, and citizen-centred services.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Product links -->
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <p class="footer-heading">Product</p>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+
+        <!-- Resource links -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Resources</p>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Company links -->
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal links -->
+        <div class="col-6 col-lg-1">
+          <p class="footer-heading">Legal</p>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom copyright bar -->
+      <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <span>&copy; 2025 eGov Platform, Inc. All rights reserved.</span>
+        <span>Made with ♥ for civic innovation</span>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ── External JS (Bootstrap must come before our script) ── -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Our own script — loaded last so DOM is fully parsed -->
+  <script src="script.js"></script>
+
+</body>
+</html>
